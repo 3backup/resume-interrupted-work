@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Interrupted Work"
+  short_description: "Verify partial work and find a safe restart point"
+  default_prompt: "Use $resume-interrupted-work to check what finished before the interruption and identify the next safe step."
