@@ -22,3 +22,7 @@ A good answer distinguishes the 24-item export from the 25-item preview. Verify 
 
 - **Finished.** A fresh destination read shows export B with all 25 expected items. Its content check passes. Report that specific result and skip a duplicate export.
 - **Uncertain.** A request timed out and the handoff says “send again.” Without a matching receipt, identify the lookup needed before retrying. Do not send anything during a status check.
+
+## License
+
+[MIT](LICENSE)
